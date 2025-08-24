@@ -1,11 +1,11 @@
 [package]
 name = "confetty-tui"
-version = "0.1.1"
+version = "0.1.2"
 edition = "2021"
-authors = ["Rust Port of confetty"]
+authors = ["Med0paW <medopaw@gmail.com>"]
 description = "Confetti and fireworks in your terminal"
 license = "MIT"
-repository = "https://github.com/yourui/confetty-tui"
+repository = "https://github.com/medopaw/confetty-tui"
 
 [[bin]]
 name = "confetty-tui"
