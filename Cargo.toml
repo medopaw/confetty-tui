@@ -1,0 +1,19 @@
+[package]
+name = "confetty-tui"
+version = "0.1.0"
+edition = "2021"
+authors = ["Rust Port of confetty"]
+description = "Confetti and fireworks in your terminal"
+license = "MIT"
+repository = "https://github.com/yourui/confetty-tui"
+
+[[bin]]
+name = "confetty"
+path = "src/main.rs"
+
+[dependencies]
+ratatui = "0.28"
+crossterm = "0.28"
+rand = "0.8"
+tokio = { version = "1.0", features = ["full"] }
+anyhow = "1.0"
