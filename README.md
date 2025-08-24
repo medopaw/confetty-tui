@@ -38,11 +38,11 @@ ssh -p 2223 ssh.caarlos0.dev # Fireworks
 ### Usage
 
 ```bash
-confetty
+confetty-tui
 ```
 
 ```bash
-confetty fireworks
+confetty-tui fireworks
 ```
 
 Press any key to cause more confetti / fireworks to appear.
